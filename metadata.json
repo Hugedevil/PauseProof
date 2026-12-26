@@ -1,0 +1,6 @@
+{
+  "name": "PauseProof",
+  "description": "Pause. Check. Protect. A privacy-first digital financial fraud checker and scam awareness platform that analyzes suspicious messages, emails, and links locally in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

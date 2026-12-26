@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  /* Semantic Alert Colors */
+  --color-safe: #057a55;
+  --color-on-safe: #ffffff;
+  --color-safe-container: #def7ec;
+  --color-on-safe-container: #03543f;
+
+  --color-warning: #b45309;
+  --color-on-warning: #ffffff;
+  --color-warning-container: #fef3c7;
+  --color-on-warning-container: #78350f;
+
+  --color-danger: #c81e1e;
+  --color-on-danger: #ffffff;
+  --color-danger-container: #fde8e8;
+  --color-on-danger-container: #771d1d;
+
+  /* PauseProof Brand & Surface Palette */
+  --color-light-primary: #001428;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #0f2942;
+  --color-light-on-primary-container: #d1e4ff;
+
+  --color-light-secondary: #006a61;
+  --color-light-on-secondary: #ffffff;
+  --color-light-secondary-container: #d5f5f0;
+  --color-light-on-secondary-container: #003732;
+
+  --color-shield-mint: #6bd8cb;
+
+  --color-light-tertiary: #49607c;
+  --color-light-tertiary-container: #e9f1ff;
+  --color-light-on-tertiary-container: #19324b;
+
+  --color-light-background: #f7f9fb;
+  --color-light-on-background: #191c1e;
+  --color-light-surface: #f7f9fb;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #f2f4f6;
+  --color-light-surface-container: #eceef0;
+  --color-light-surface-container-high: #e6e8ea;
+  --color-light-surface-container-highest: #e0e3e5;
+  --color-light-on-surface: #191c1e;
+  --color-light-on-surface-variant: #43474d;
+  --color-light-outline: #74777e;
+  --color-light-outline-variant: #c3c6ce;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-headline: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Motion */
+  --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-light-background);
+    color: var(--color-light-on-surface);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-headline);
+  }
+}
+
+@keyframes panel-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-panel-enter {
+  animation: panel-enter 280ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-smooth {
+    scroll-behavior: auto;
+  }
+  .animate-panel-enter {
+    animation: none;
+  }
+}
